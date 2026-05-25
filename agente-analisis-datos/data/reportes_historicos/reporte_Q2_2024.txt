@@ -1,0 +1,32 @@
+REPORTE EJECUTIVO — Q2 2024
+Fecha: 30 de junio de 2024
+Área: Análisis Comercial
+
+RESUMEN EJECUTIVO
+Las ventas del Q2 2024 mostraron una caída del 18% respecto al Q1, 
+principalmente atribuida a la reducción de demanda en el segmento B2B 
+durante abril y mayo. Se detectaron anomalías críticas en la semana del 
+22 al 26 de abril (caída de ventas de 38% por debajo del promedio), 
+relacionadas con una falla en el sistema de pagos.
+
+TENDENCIAS IDENTIFICADAS
+- Ventas: tendencia negativa del Q1 al Q2 (-18%), recuperación parcial en junio (+7%)
+- Costos operativos: incremento sostenido del 12% trimestral
+- Margen bruto: reducción de 45.1% en Q1 a 38.3% en Q2
+- Clientes nuevos: caída del 25% respecto al trimestre anterior
+
+ANOMALÍAS DETECTADAS
+1. Semana del 22-26 abril: caída brusca de ventas (-38% vs promedio)
+   - Causa raíz: falla en pasarela de pagos durante 72 horas
+   - Impacto estimado: $124,000 USD en ventas perdidas
+2. Mayo 15: pico inusual en costos operativos (+22% en un día)
+   - Causa raíz: mantenimiento de emergencia en infraestructura
+
+COMPARACIÓN CON Q2 2023
+El Q2 2024 muestra una caída del 8% respecto al Q2 2023 en ventas totales,
+pero una mejora del 3% en margen bruto por optimización de procesos.
+
+RECOMENDACIONES
+1. Implementar sistema de respaldo para pasarela de pagos
+2. Revisar política de costos operativos para reducir picos
+3. Fortalecer pipeline de captación de clientes nuevos

@@ -1,0 +1,20 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Credenciales y variables de entorno secretas
+.env
+
+# Cachés de Python y Notebooks
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos generados dinámicamente en ejecución (opcional omitir o subir solo plantillas)
+outputs/faiss_index/
+outputs/sesiones/sesion_*.json
+outputs/tendencias_*.png
+outputs/reporte_*.txt
+outputs/reporte_*.pdf

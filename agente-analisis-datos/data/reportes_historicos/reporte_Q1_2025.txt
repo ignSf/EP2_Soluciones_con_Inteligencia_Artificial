@@ -1,0 +1,30 @@
+REPORTE EJECUTIVO — Q1 2025
+Fecha: 31 de marzo de 2025
+Área: Análisis Comercial
+
+RESUMEN EJECUTIVO
+El Q1 2025 registró el mejor desempeño histórico de la compañía con
+ingresos de $4.2M USD, superando el objetivo trimestral en un 12%.
+La tasa de retención de clientes alcanzó el 97.8%, nuevo récord.
+
+TENDENCIAS IDENTIFICADAS
+- Ventas: crecimiento sostenido del 23% respecto al Q4 2024
+- Margen bruto: promedio de 44.9%, el más alto en 3 años
+- Clientes nuevos: +890 en el trimestre (+31% vs Q1 2024)
+- NPS (Net Promoter Score): promedio de 56, categoría "Excelente"
+
+ANOMALÍAS DETECTADAS
+1. Enero 14-15: caída de ventas del 22% (festivo regional)
+   - Patrón recurrente, esperado y sin impacto en proyecciones
+2. Marzo 28: pico de tickets de soporte (+180%)
+   - Relacionado con actualización de plataforma, resuelto en 4 horas
+
+FACTORES DE ÉXITO
+- Lanzamiento de campaña de fidelización en enero: +15% retención
+- Optimización del proceso de onboarding: reducción del 35% en tiempo
+- Nueva integración con CRM: visibilidad completa del ciclo de ventas
+
+PROYECCIÓN Q2 2025
+Se proyecta crecimiento del 8-12% en ventas respecto a Q1 2025.
+Riesgo identificado: estacionalidad baja en semanas festivas de abril/mayo.
+Se recomienda incrementar actividad de marketing digital en esos períodos.

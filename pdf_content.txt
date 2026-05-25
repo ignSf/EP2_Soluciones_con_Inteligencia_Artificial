@@ -1,0 +1,472 @@
+﻿--- PAGE 1 ---
+ 
+Subdirecci├│n de Dise├▒o Instruccional 
+                  2025 
+ 
+1 
+Evaluaci├│n Parcial N┬░2 
+Encargo: Desarrollo de un Agente Funcional 
+Instrucciones y pauta de evaluaci├│n  
+Estudiante 
+ 
+Sigla 
+Nombre Asignatura 
+Tiempo Asignado 
+% Ponderaci├│n 
+ISY0101 
+Optativo Ingenier├¡a de Soluciones con IA 
+2 horas pedag├│gicas 
+35% 
+ 
+1.  Instrucciones generales  
+Descripci├│n  
+ÔÇó 
+La Evaluaci├│n Parcial 2 los/las estudiantes desarrollan la segunda parte del proyecto iniciado en la evaluaci├│n parcial anterior.  
+Implementan un agente funcional capaz de integrar herramientas de consulta, escritura y razonamiento en un flujo de trabajo 
+organizacional. Deben configurar adecuadamente los procesos de memoria, demostrar planificaci├│n y toma de decisiones adaptativas, y 
+entregar una documentaci├│n t├®cnica que explique la orquestaci├│n de todos los componentes implementados. 
+ÔÇó 
+Medir├í los siguientes Indicadores de Logro: 
+Ôû¬ 
+IL2.1 Construye agentes funcionales que integran herramientas de consulta, escritura y razonamiento, usando frameworks 
+espec├¡ficos, en contextos simulados de automatizaci├│n organizacional. ,  
+Ôû¬ 
+IL2.2 Configura procesos de memoria y recuperaci├│n de contexto para un agente, asegurando la continuidad de tareas en flujos 
+prolongados.  
+Ôû¬ 
+IL2.3 Implementa estrategias de planificaci├│n y toma de decisiones dentro de agentes, ajustando el comportamiento del sistema 
+ante tareas con m├║ltiples etapas y condiciones cambiantes ,  
+Ôû¬ 
+IL2.4 Documenta el dise├▒o e implementaci├│n del agente, explicando la orquestaci├│n entre componentes y su relaci├│n con el flujo 
+de trabajo automatizado que resuelve un requerimiento organizacional. 
+ 
+
+--- PAGE 2 ---
+ 
+Subdirecci├│n de Dise├▒o Instruccional 
+                  2025 
+ 
+2 
+ÔÇó 
+El tiempo asignado para esta evaluaci├│n es de 2 semanas y se realiza en parejas. 
+ÔÇó 
+Los/las estudiantes inician su trabajo en el taller de proyectos (TAITE 7) con el/la docente, pero deben finalizar el encargo en su tiempo 
+de trabajo aut├│nomo.   
+ 
+Instrucciones espec├¡ficas de la Evaluaci├│n 
+ 
+El encargo debe incluir los siguientes apartados:  
+A. Dise├▒o e implementaci├│n del agente: Crear un repositorio de c├│digo (ej. en GitHub) que muestre la integraci├│n de herramientas de 
+consulta, escritura y razonamiento, usando frameworks espec├¡ficos de agentes (ejemplo: LangChain Agents, Haystack Agents, Autogen, 
+etc.). (IE1, IE2). 
+B. Configuraci├│n de memoria y recuperaci├│n de contexto: Implementar y documentar mecanismos de memoria de corto y largo plazo que 
+permitan al agente mantener coherencia en tareas prolongadas. (IE3 y IE4) 
+C. Planificaci├│n y toma de decisiones: Demostrar mediante ejemplos o pruebas c├│mo el agente ajusta su comportamiento en distintas etapas 
+o ante condiciones cambiantes. (IE5, IE6). 
+D. Documentaci├│n t├®cnica: Incluir un README detallado y diagramas de orquestaci├│n de componentes, explicando las decisiones de dise├▒o 
+y la integraci├│n entre m├│dulos. (IE7. IE8) 
+E. Redacci├│n t├®cnica, coherente y clara. (IE10) 
+F. Incluir diagramas y ejemplos de flujos de trabajo. (IE9) 
+G. Referencias bibliogr├íficas y de frameworks utilizados, con formato APA. (IE9) 
+ 
+Los aspectos formales son: 
+ÔÇó 
+El proyecto se entrega mediante un informe escrito de un m├íximo de cinco p├íginas, elaborado en formato Word o PDF, que integre de 
+manera estructurada todos los aspectos clave del trabajo desarrollado. 
+ÔÇó 
+Adicionalmente, se requerir├í la entrega de un repositorio digital (en GitHub o GitLab) que contenga todo el c├│digo fuente desarrollado, 
+junto con documentaci├│n sobre su funcionamiento, bocetos de dise├▒o y evidencia de pruebas de software realizadas. Es obligatorio 
+incluir un archivo README que explique de manera clara y resumida las instrucciones precisas para ejecutar el sistema y los scripts 
+asociados, permitiendo as├¡ que cualquier evaluador comprenda, aplique y valide el funcionamiento del proyecto. 
+ÔÇó 
+Tanto el informe como el enlace al repositorio deber├ín enviarse a trav├®s de la plataforma AVA y al correo electr├│nico del docente, dentro 
+del plazo estipulado en el cronograma. 
+ 
+Los materiales, herramientas o insumos requeridos son: 
+
+--- PAGE 3 ---
+ 
+Subdirecci├│n de Dise├▒o Instruccional 
+                  2025 
+ 
+3 
+ÔÇó 
+Computador con acceso a internet. 
+ÔÇó 
+Frameworks para desarrollo de agentes y memoria. 
+ÔÇó 
+Repositorio de c├│digo (GitHub, GitLab u otro). 
+ÔÇó 
+Acceso a documentaci├│n t├®cnica. 
+ 
+ 
+2. Pauta de Evaluaci├│n  
+Categor├¡a 
+% logro 
+Descripci├│n niveles de logro 
+Muy buen desempe├▒o 
+100% 
+Demuestra un desempe├▒o destacado, evidenciando el logro de todos los aspectos evaluados en el indicador.  
+Buen desempe├▒o 
+80% 
+Demuestra un alto desempe├▒o del indicador, presentando peque├▒as omisiones, dificultades y/o errores. 
+Desempe├▒o aceptable  
+60% 
+Demuestra un desempe├▒o competente, evidenciando el logro de los elementos b├ísicos del indicador, pero con 
+omisiones, dificultades o errores. 
+Desempe├▒o incipiente  
+30% 
+Presenta importantes omisiones, dificultades o errores en el desempe├▒o, que no permiten evidenciar los 
+elementos b├ísicos del logro del indicador, por lo que no puede ser considerado competente. 
+Desempe├▒o no logrado 
+0% 
+Presenta ausencia o incorrecto desempe├▒o. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+--- PAGE 4 ---
+ 
+Subdirecci├│n de Dise├▒o Instruccional 
+                  2025 
+ 
+4 
+ 
+Indicador de Evaluaci├│n 
+Categor├¡as de Respuesta 
+Ponderaci├│n 
+Indicador de 
+Evaluaci├│n 
+Muy buen desempe├▒o 
+100% 
+Buen desempe├▒o 
+80% 
+Desempe├▒o aceptable 
+60% 
+Desempe├▒o incipiente 
+30% 
+Desempe├▒o no logrado 
+0% 
+IE1. Configura las herramientas 
+dentro del agente, asegurando que 
+ejecute funciones espec├¡ficas con 
+autonom├¡a.   
+Configura todas las 
+herramientas del agente 
+de forma aut├│noma y 
+precisa, ejecutando 
+funciones espec├¡ficas sin 
+errores. 
+Configura la mayor├¡a de 
+las herramientas del 
+agente, logrando 
+autonom├¡a funcional 
+con m├¡nimos ajustes 
+necesarios. 
+Configura parcialmente 
+las herramientas del 
+agente, permitiendo 
+funciones b├ísicas con 
+autonom├¡a limitada. 
+Configura algunas 
+herramientas del 
+agente, pero con 
+errores que impiden su 
+funcionamiento 
+aut├│nomo. 
+No configura 
+herramientas o la 
+configuraci├│n impide la 
+ejecuci├│n de funciones. 
+10% 
+IE2. Integra frameworks adecuados 
+para el desarrollo del agente, 
+garantizando su escalabilidad y 
+compatibilidad t├®cnica.   
+Integra frameworks 
+totalmente adecuados, 
+asegurando 
+escalabilidad y 
+compatibilidad t├®cnica. 
+Integra frameworks 
+adecuados con leves 
+limitaciones en 
+escalabilidad o 
+compatibilidad. 
+Integra frameworks 
+parcialmente 
+adecuados, 
+comprometiendo uno 
+de los dos criterios 
+(escalabilidad o 
+compatibilidad). 
+Integra frameworks 
+poco adecuados que 
+limitan seriamente el 
+desempe├▒o del agente. 
+ 
+No integra frameworks 
+o los integrados no 
+permiten desarrollo 
+funcional del agente. 
+ 
+10% 
+IE3. Configura procesos de 
+memoria de contenido para un 
+agente, asegurando la continuidad 
+de tareas en flujos prolongados. 
+Configura 
+completamente los 
+procesos de memoria 
+de contenido, 
+asegurando continuidad 
+efectiva en flujos 
+prolongados. 
+Configura los procesos 
+de memoria con 
+peque├▒as fallas que 
+afectan levemente la 
+continuidad. 
+Configura parcialmente 
+los procesos de 
+memoria, con 
+limitaciones notables en 
+la continuidad del flujo. 
+Configura procesos de 
+memoria de forma 
+deficiente, afectando 
+significativamente la 
+continuidad. 
+No configura procesos 
+de memoria de 
+contenido o estos son 
+inoperantes. 
+10% 
+IE4. Configura procesos de 
+recuperaci├│n de contexto 
+sem├íntico para un agente, 
+asegurando la continuidad de 
+tareas en flujos prolongados. 
+ 
+Configura de forma 
+completa y precisa la 
+recuperaci├│n sem├íntica 
+de contexto, logrando 
+continuidad s├│lida. 
+ 
+Configura recuperaci├│n 
+sem├íntica con 
+peque├▒os errores que 
+no comprometen 
+mayormente el flujo. 
+ 
+Configura parcialmente 
+la recuperaci├│n de 
+contexto, con 
+interrupciones 
+ocasionales en el flujo. 
+ 
+Configura procesos 
+incompletos o 
+inconsistentes de 
+recuperaci├│n sem├íntica, 
+generando 
+interrupciones 
+frecuentes. 
+ 
+No configura procesos 
+de recuperaci├│n de 
+contexto o son 
+ineficaces. 
+ 
+10% 
+IE5. Dise├▒a esquemas de 
+planificaci├│n de tareas, para 
+secuenciar las actividades del 
+agente seg├║n prioridades.   
+ 
+Dise├▒a esquemas de 
+planificaci├│n claros, 
+l├│gicos y priorizados que 
+optimizan el flujo de 
+tareas del agente. 
+ 
+Dise├▒a esquemas 
+funcionales con 
+peque├▒as mejoras 
+pendientes en la 
+secuenciaci├│n o 
+prioridades. 
+Dise├▒a esquemas con 
+l├│gica b├ísica pero poco 
+priorizados o 
+incompletos. 
+ 
+Dise├▒a esquemas 
+confusos o sin una 
+secuencia clara de 
+tareas. 
+ 
+ 
+No dise├▒a esquemas de 
+planificaci├│n de tareas. 
+ 
+10% 
+IE6. Demuestra mediante ejemplos 
+la toma de decisiones del agente, 
+garantizando que su 
+comportamiento responda a las 
+condiciones del entorno 
+automatizado.   
+Demuestra con 
+m├║ltiples ejemplos 
+claros c├│mo el agente 
+toma decisiones 
+adaptativas seg├║n el 
+entorno. 
+Demuestra ejemplos 
+relevantes aunque con 
+menor diversidad o 
+profundidad en los 
+escenarios. 
+Demuestra ejemplos 
+b├ísicos que ilustran 
+decisiones del agente de 
+forma limitada. 
+Demuestra ejemplos 
+poco claros o que no 
+evidencian 
+adecuadamente el 
+comportamiento del 
+agente. 
+No demuestra ejemplos 
+de toma de decisiones o 
+los ejemplos no son 
+v├ílidos. 
+10% 
+
+--- PAGE 5 ---
+ 
+Subdirecci├│n de Dise├▒o Instruccional 
+                  2025 
+ 
+5 
+IE7. Elabora un diagrama de 
+orquestaci├│n de componentes y un 
+archivo README en un repositorio 
+github, describiendo la arquitectura 
+general del agente. 
+Elabora diagrama y 
+README completos y 
+claros, describiendo la 
+arquitectura del agente 
+con detalle. 
+Elabora ambos recursos 
+con informaci├│n 
+adecuada pero menor 
+nivel de detalle o 
+claridad. 
+Elabora uno de los 
+recursos correctamente 
+o ambos de forma 
+parcial. 
+Elabora los recursos de 
+forma incompleta o 
+confusa, dificultando la 
+comprensi├│n de la 
+arquitectura. 
+No elabora diagrama ni 
+README o el contenido 
+no es pertinente. 
+10% 
+IE8. Justifica la elecci├│n de 
+componentes en el dise├▒o del 
+agente, demostrando alineaci├│n 
+entre herramientas y 
+requerimientos del flujo de trabajo.   
+Justifica de forma clara y 
+fundamentada la 
+elecci├│n de todos los 
+componentes seg├║n los 
+requerimientos del 
+flujo. 
+Justifica la mayor├¡a de 
+las elecciones, con 
+razonamientos t├®cnicos 
+pertinentes. 
+Justifica parcialmente 
+las elecciones, sin 
+evidencia clara de 
+alineaci├│n con el flujo. 
+Justifica de forma 
+limitada o con 
+argumentos poco 
+pertinentes. 
+No justifica la elecci├│n 
+de componentes o lo 
+hace incorrectamente. 
+10% 
+IE9. Elabora un informe t├®cnico, 
+que incluye diagramas y flujos de 
+trabajo, respaldando las decisiones 
+de dise├▒o con documentaci├│n. 
+Elabora un informe 
+t├®cnico completo, con 
+diagramas precisos y 
+documentaci├│n s├│lida 
+que respalda el dise├▒o. 
+Elabora un informe 
+adecuado, con 
+diagramas funcionales y 
+documentaci├│n general. 
+Elabora un informe con 
+contenido parcial o 
+incompleto en 
+diagramas o 
+documentaci├│n. 
+ 
+Elabora un informe 
+poco estructurado, con 
+escasa documentaci├│n o 
+ausencias notables. 
+ 
+No elabora informe 
+t├®cnico o el contenido 
+es irrelevante. 
+10% 
+IE10. Utiliza en el informe un 
+lenguaje t├®cnico, argumentando 
+sus respuestas con respaldado en 
+evidencias y/o ejemplos concretos. 
+Utiliza lenguaje t├®cnico 
+preciso, con 
+argumentaci├│n s├│lida 
+respaldada en ejemplos 
+o evidencia clara. 
+Utiliza lenguaje t├®cnico 
+adecuado y presenta 
+argumentos bien 
+fundamentados en 
+general. 
+Utiliza lenguaje t├®cnico 
+b├ísico y presenta 
+argumentos con escaso 
+respaldo. 
+Utiliza lenguaje poco 
+t├®cnico o argumentos 
+d├®biles y poco claros. 
+No utiliza lenguaje 
+t├®cnico ni presenta 
+argumentos v├ílidos. 
+10% 
+Total 
+100% 
+ 
+
